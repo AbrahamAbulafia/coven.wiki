@@ -4,6 +4,7 @@
 
 * Getting Started
 * What is Coven?
+* [[What's Wrong With Facebook?]]
 * System Requirements
 
 ![](http://1.bp.blogspot.com/-9KHVpHCKD40/TdGlBuuVTUI/AAAAAAAAACs/UR9JKqBUIOg/s1600/The+Philosopher+in+Mediation.jpg)
