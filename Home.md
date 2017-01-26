@@ -1,6 +1,8 @@
 # Welcome to the Coven Project.
 
-### _"The knowledge of anything, since all things have causes, is not acquired or complete unless it is known by its causes."_ -Avicenna
+##### _"The knowledge of anything, since all things have causes, is not acquired or complete unless it is known by its causes."_ -Avicenna
+
+##### _“Forming grammatically correct sentences is for the normal individual the prerequisite for any submission to social laws. No one is supposed to be ignorant of grammaticality; those who are belong in special institutions. The unity of language is fundamentally political.”_ ― Gilles Deleuze, A Thousand Plateaus: Capitalism and Schizophrenia 
 
 * Getting Started
 * What is Coven?
