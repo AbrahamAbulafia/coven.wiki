@@ -6,6 +6,6 @@ One particular egregious problem is passive surveillance of web browsing. This r
 
 Virtually any mainstream VC backed web company brokers your information on the open market and in virtually all cases this information ends up in the hands of domestic/foreign governments and corporations. They have your medical info, your credit card purchasing info, your web browsing data, even [your genetic "ladder"](http://static.makers.com/3T8CtZerVp9DO_UhGLc459yF9qfHiDSC8UKIAt9Enl8.jpeg). We are scarcely human beings or citizens in this age, we are merely a complex of purchasing habits with no real agency or rights. Privacy has long been considered a necessary element of freedom, as was indicated in the United States Constitution.
 
-Most 1st world nations have regulations against the retention, storage and marketing of personal information. The modern United States of America is not one of those nations.
+Most 1st world nations have regulations against the retention, storage and marketing of personal information. The modern [United States of America is not one of those nations](https://internethealthreport.org/v01/privacy-and-security/).
 
 How can we solve this problem?
