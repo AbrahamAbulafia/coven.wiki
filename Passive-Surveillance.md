@@ -8,4 +8,4 @@ Virtually any mainstream VC backed web company brokers your information on the o
 
 Most 1st world nations have regulations against the retention, storage and marketing of personal information. The modern [United States of America is not one of those nations](https://internethealthreport.org/v01/privacy-and-security/).
 
-How can we solve this problem?
+[[How can we solve the problem of Passive Surveillance?]]
